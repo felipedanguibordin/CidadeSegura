@@ -1,0 +1,22 @@
+/** Barrel: importe componentes com `import { Button } from '@/components'`. */
+export { Button } from './Button';
+export { Card } from './Card';
+export { EmptyState } from './EmptyState';
+export { Input } from './Input';
+export { Logo, LogoPin } from './Logo';
+export { MenuItem } from './MenuItem';
+export { NotificationItem } from './NotificationItem';
+export { ProblemTypeTile } from './ProblemTypeTile';
+export { ReportCard } from './ReportCard';
+export { ReportImage } from './ReportImage';
+export { ScreenHeader } from './ScreenHeader';
+export { ShortcutCard } from './ShortcutCard';
+export { Skyline } from './Skyline';
+export { StatusBadge } from './StatusBadge';
+export { StatusFilter, type StatusFilterValue } from './StatusFilter';
+export { StatusTimeline } from './StatusTimeline';
+export { StepIndicator } from './StepIndicator';
+export { MapLegend } from './map/MapLegend';
+export { ReportsMap } from './map/ReportsMap';
+export type { ReportsMapHandle } from './map/types';
+export { StatusPin } from './map/StatusPin';
